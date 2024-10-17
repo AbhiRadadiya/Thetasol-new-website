@@ -1,0 +1,24 @@
+<svg width="154" height="161" viewBox="0 0 154 161" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M49.2461 111.756C64.4242 126.913 89.1214 126.913 104.3 111.756C119.48 96.594 119.48 71.9249 104.301 56.7673C89.1214 41.6076 64.4242 41.6076 49.2461 56.7673C34.0679 71.9249 34.0679 96.594 49.2461 111.756ZM131.084 30.0158C161.032 59.9278 161.03 108.595 131.082 138.505C101.135 168.415 52.4104 168.415 22.462 138.505C-7.4845 108.595 -7.48457 59.9278 22.4599 30.0158C52.4084 0.105751 101.137 0.105751 131.084 30.0158Z" fill="#FB411F"/>
+<mask id="mask0_44_739" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="4" y="0" width="139" height="138">
+<path d="M24.8768 20.1088C51.7209 -6.7026 95.2443 -6.7026 122.086 20.1088C148.93 46.9182 148.93 90.3866 122.086 117.198C95.2443 144.009 51.7209 144.009 24.8768 117.198C-1.96528 90.3866 -1.96528 46.9182 24.8768 20.1088Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_44_739)">
+<path d="M-0.927734 4.17847H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 12.7756H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 21.3726H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 29.9675H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 38.5647H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 47.1616H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 55.7588H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 64.354H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 72.9509H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 81.5481H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 90.1431H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 98.7402H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 107.337H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 115.934H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 124.531H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+<path d="M-0.927734 133.128H156.501" stroke="#030405" stroke-width="4.16667" stroke-miterlimit="2"/>
+</g>
+</svg>
